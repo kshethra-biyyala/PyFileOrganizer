@@ -1,0 +1,15 @@
+2026-06-30 10:57:19,234 [INFO] Program Started
+2026-06-30 10:57:28,946 [INFO] Summary: Successfully moved 9 files to sorted categories. 0 folders/items skipped. 0 errors occurred.
+2026-06-30 11:08:51,897 [ERROR] KeyboardInterrupt
+2026-06-30 11:09:02,548 [INFO] Program Started
+2026-06-30 11:09:07,902 [INFO] Summary: Listed 0 files and 0 directories in 'sample_folder'.
+2026-06-30 11:34:08,625 [INFO] Program Started
+2026-06-30 11:34:11,753 [INFO] Summary: Listed 12 files and 0 directories in 'sample_folder'.
+2026-06-30 11:34:28,405 [INFO] Summary: Counted 12 total files in the source folder.
+2026-06-30 11:34:41,542 [INFO] Summary: Search for 'mus' complete. Found 1 matching file(s).
+2026-06-30 11:35:01,603 [INFO] Summary: Successfully copied 12 files to sorted categories. 0 folders/items skipped. 0 errors occurred.
+2026-06-30 11:44:16,577 [INFO] Summary: Listed 16 files and 0 directories in 'sample_folder'.
+2026-06-30 11:44:36,566 [INFO] Summary: Successfully copied 16 files to sorted categories. 0 folders/items skipped. 0 errors occurred.
+2026-06-30 11:47:42,783 [INFO] Summary: Successfully copied 16 files to sorted categories. 0 folders/items skipped. 0 errors occurred.
+2026-06-30 12:03:54,103 [INFO] Program Started
+2026-06-30 12:04:00,596 [INFO] Summary: Successfully copied 22 files to sorted categories. 0 folders/items skipped. 0 errors occurred.
